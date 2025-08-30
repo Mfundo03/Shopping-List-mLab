@@ -1,0 +1,62 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "john_doe",
+      "password": "password123",
+      "profile": {
+        "firstName": "John",
+        "lastName": "Doe",
+        "email": "john@example.com"
+      }
+    },
+    {
+      "id": 2,
+      "username": "jane_smith",
+      "password": "password456",
+      "profile": {
+        "firstName": "Jane",
+        "lastName": "Smith",
+        "email": "jane@example.com"
+      }
+    }
+  ],
+  "shoppingLists": [
+    {
+      "id": 1,
+      "userId": 1,
+      "items": [
+        {
+          "id": 1,
+          "name": "Milk",
+          "quantity": 2,
+          "completed": false
+        },
+        {
+          "id": 2,
+          "name": "Bread",
+          "quantity": 1,
+          "completed": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "items": [
+        {
+          "id": 3,
+          "name": "Eggs",
+          "quantity": 12,
+          "completed": false
+        },
+        {
+          "id": 4,
+          "name": "Butter",
+          "quantity": 1,
+          "completed": false
+        }
+      ]
+    }
+  ]
+}
